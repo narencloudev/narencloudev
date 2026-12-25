@@ -29,56 +29,24 @@ I focus on clean data modelling, governed pipelines, and performance-optimised D
 
 ## 🛠️ Core Expertise
 
-<table>
-  <tr>
-    <td><b>☁️ Cloud</b></td>
-    <td>Microsoft Azure</td>
-  </tr>
-  <tr>
-    <td><b>🔄 Data Integration</b></td>
-    <td>Azure Data Factory, Lakeflow Connect</td>
-  </tr>
-  <tr>
-    <td><b>🗄️ Storage</b></td>
-    <td>Azure Data Lake Storage Gen2, Delta Lake</td>
-  </tr>
-  <tr>
-    <td><b>⚡ Processing</b></td>
-    <td>Apache Spark, PySpark, Structured Streaming</td>
-  </tr>
-  <tr>
-    <td><b>🏠 Lakehouse</b></td>
-    <td>Databricks, Medallion Architecture, Unity Catalog</td>
-  </tr>
-  <tr>
-    <td><b>🧵 Pipelines</b></td>
-    <td>Lakeflow Declarative Pipelines, AUTO CDC, Change Data Feed</td>
-  </tr>
-  <tr>
-    <td><b>🚀 Optimisation</b></td>
-    <td>Liquid Clustering, Predictive Optimization, Photon</td>
-  </tr>
-  <tr>
-    <td><b>💻 Programming</b></td>
-    <td>Python, SQL</td>
-  </tr>
-  <tr>
-    <td><b>🔧 Version Control</b></td>
-    <td>Git, GitHub, Declarative Automation Bundles</td>
-  </tr>
+<table width="100%">
+  <tr><td width="30%"><b>☁️ Cloud</b></td><td width="70%">Microsoft Azure</td></tr>
+  <tr><td><b>🔄 Data Integration</b></td><td>Azure Data Factory, Lakeflow Connect</td></tr>
+  <tr><td><b>🗄️ Storage</b></td><td>Azure Data Lake Storage Gen2, Delta Lake</td></tr>
+  <tr><td><b>⚡ Processing</b></td><td>Apache Spark, PySpark, Structured Streaming</td></tr>
+  <tr><td><b>🏠 Lakehouse</b></td><td>Databricks, Medallion Architecture, Unity Catalog</td></tr>
+  <tr><td><b>🧵 Pipelines</b></td><td>Lakeflow Declarative Pipelines, AUTO CDC, Change Data Feed</td></tr>
+  <tr><td><b>🚀 Optimisation</b></td><td>Liquid Clustering, Predictive Optimization, Photon</td></tr>
+  <tr><td><b>💻 Programming</b></td><td>Python, SQL</td></tr>
+  <tr><td><b>🔧 Version Control</b></td><td>Git, GitHub, Declarative Automation Bundles</td></tr>
 </table>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0078D4,100:FF3621&height=70&section=header" width="100%" alt="Header" />
-
 ## 🚀 Featured Work
 
-<table>
-  <tr>
-    <th align="left">Project</th>
-    <th align="left">Focus</th>
-  </tr>
+<table width="100%">
+  <tr><th align="left" width="55%">Project</th><th align="left" width="45%">Focus</th></tr>
   <tr>
     <td><b>Healthcare Data Engineering & Insurance Claims Lakehouse</b></td>
     <td>Lakehouse design, claims modelling, SCD</td>
@@ -107,45 +75,6 @@ I focus on clean data modelling, governed pipelines, and performance-optimised D
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF3621,100:0078D4&height=4" width="100%" alt="Divider" />
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! ⭐
 
 </div>
-
-
-
-
-## 1. Waving
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Waving" />
-
-## 2. Soft
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Soft" />
-
-## 3. Rounded
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Rounded" />
-
-## 4. Venom
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Venom" />
-
-## 5. Shark
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Shark" />
-
-## 6. Slice
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Slice" />
-
-## 7. Egg
-<img src="https://capsule-render.vercel.app/api?type=egg&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Egg" />
-
-## 8. Cylinder
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Cylinder" />
-
-## 9. Peak
-<img src="https://capsule-render.vercel.app/api?type=peak&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Peak" />
-
-## 10. Moon
-<img src="https://capsule-render.vercel.app/api?type=moon&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Moon" />
-
-## 11. Blur
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:0078D4,100:FF3621&height=90&section=header" width="100%" alt="Blur" />
-
-## 12. Rect Line
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0078D4,100:FF3621&height=4" width="100%" alt="Rect" />
