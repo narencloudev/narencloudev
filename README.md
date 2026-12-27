@@ -45,7 +45,7 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
 
 ---
 
-## 🚀 Featured Work
+## 🚀 Featured Works
 
 <table width="100%">
   <tr><th align="left" width="55%">Repository</th><th align="left" width="45%">Projects Inside</th></tr>
