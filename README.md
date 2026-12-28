@@ -32,15 +32,15 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
 ## 🛠 Core Expertise
 
 <table>
-  <tr><td width="300"><b>☁ Cloud</b></td><td width="700">Microsoft Azure</td></tr>
-  <tr><td width="300"><b>🔄 Data Integration</b></td><td width="700">Azure Data Factory, ADF Mapping Data Flows</td></tr>
-  <tr><td width="300"><b>🗄 Storage</b></td><td width="700">Azure Data Lake Storage Gen2, Delta Lake</td></tr>
-  <tr><td width="300"><b>⚡ Processing</b></td><td width="700">Spark SQL, PySpark, SQL</td></tr>
-  <tr><td width="300"><b>🏠 Lakehouse</b></td><td width="700">Databricks, Medallion Architecture, Unity Catalog</td></tr>
-  <tr><td width="300"><b>🧵 Pipelines</b></td><td width="700">Lakeflow Declarative Pipelines, AUTO CDC, Data Quality Expectations</td></tr>
-  <tr><td width="300"><b>🔁 Incremental Load</b></td><td width="700">CDC, Change Tracking, Watermark-Based Incremental Load</td></tr>
-  <tr><td width="300"><b>🚀 Delta Lake</b></td><td width="700">MERGE, OPTIMIZE, VACUUM, Time Travel, Z-ORDER</td></tr>
-  <tr><td width="300"><b>🔧 DevOps</b></td><td width="700">Azure DevOps CI/CD, Git, GitHub</td></tr>
+  <tr><td width="300"><b> Cloud</b></td><td width="700">Microsoft Azure</td></tr>
+  <tr><td width="300"><b> Data Integration</b></td><td width="700">Azure Data Factory, ADF Mapping Data Flows</td></tr>
+  <tr><td width="300"><b> Storage</b></td><td width="700">Azure Data Lake Storage Gen2, Delta Lake</td></tr>
+  <tr><td width="300"><b> Processing</b></td><td width="700">Spark SQL, PySpark, SQL</td></tr>
+  <tr><td width="300"><b> Lakehouse</b></td><td width="700">Databricks, Medallion Architecture, Unity Catalog</td></tr>
+  <tr><td width="300"><b> Pipelines</b></td><td width="700">Lakeflow Declarative Pipelines, AUTO CDC, Data Quality Expectations</td></tr>
+  <tr><td width="300"><b> Incremental Load</b></td><td width="700">CDC, Change Tracking, Watermark-Based Incremental Load</td></tr>
+  <tr><td width="300"><b> Delta Lake</b></td><td width="700">MERGE, OPTIMIZE, VACUUM, Time Travel, Z-ORDER</td></tr>
+  <tr><td width="300"><b> DevOps</b></td><td width="700">Azure DevOps CI/CD, Git, GitHub</td></tr>
 </table>
 
 ---
@@ -59,11 +59,11 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
 
 ## 🎯 Focus Areas
 
-- 🏠 Lakehouse architecture and dimensional modelling
-- 🔐 Governed, declarative pipelines with Unity Catalog
-- 🔁 Reliable CDC and slowly changing dimensions
-- ✅ Data quality, validation, and reconciliation
-- 📊 ADF and Databricks data pipelines
+-  Lakehouse architecture and dimensional modelling
+-  Governed, declarative pipelines with Unity Catalog
+-  Reliable CDC and slowly changing dimensions
+-  Data quality, validation, and reconciliation
+-  ADF and Databricks data pipelines
 
 ---
 
