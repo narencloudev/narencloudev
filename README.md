@@ -16,6 +16,7 @@ I have built **30+ hourly ADF pipelines and Mapping Data Flows** and developed D
 
 I focus on clean data modelling, governed pipelines, data quality, and reliable incremental data processing.
 
+---
 
 ## 🚀 Featured Projects
 
@@ -26,6 +27,8 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
     <td width="300">1. Healthcare Data Engineering Platform<br />2. Regional Sales Lakehouse using Lakeflow Declarative Pipelines</td>
   </tr>
 </table>
+
+---
 
 ## 🛠 Core Expertise
 
@@ -42,6 +45,8 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
   <tr><td width="300"><b>Data Quality</b></td><td width="700">Data Quality Expectations, Validation, Reconciliation</td></tr>
   <tr><td width="300"><b>DevOps</b></td><td width="700">Azure DevOps CI/CD, Git, GitHub</td></tr>
 </table>
+
+---
 
 ## 🌱 Currently Learning
 
