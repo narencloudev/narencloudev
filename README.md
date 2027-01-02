@@ -21,7 +21,7 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
 ## 🚀 Featured Projects
 
 <table>
-  <tr><th align="left" width="300">Portfolio</th><th align="left" width="700">Projects Inside</th></tr>
+  <tr><th align="left" width="300">Portfolio</th><th align="left" width="700">Projects</th></tr>
   <tr>
     <td width="300"><b><a href="https://github.com/narencloudev/azure-data-engineering-projects">Azure Data Engineering Projects</a></b></td>
     <td width="300">1. Healthcare Data Engineering Platform<br />2. Regional Sales Lakehouse using Lakeflow Declarative Pipelines</td>
