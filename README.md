@@ -33,7 +33,6 @@ I focus on clean data modelling, governed pipelines, data quality, and reliable 
 ## 🛠 Core Expertise
 
 <table>
-  <tr><th align="left" width="300">Area</th><th align="left" width="700">Skills</th></tr>
   <tr><td width="300"><b>Cloud</b></td><td width="700">Microsoft Azure</td></tr>
   <tr><td width="300"><b>Data Integration</b></td><td width="700">Azure Data Factory, ADF Mapping Data Flows</td></tr>
   <tr><td width="300"><b>Storage</b></td><td width="700">Azure Data Lake Storage Gen2, Delta Lake</td></tr>
